@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+SimpleBudget-Excel.xlsx
+Etsy_Listing/
+Pinterest/
+tools/etsy_assets_budget/
+Dashivo-SimpleBudget.html

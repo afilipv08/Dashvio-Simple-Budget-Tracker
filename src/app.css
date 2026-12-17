@@ -1,0 +1,38 @@
+/* ===== Simple Budget additions ===== */
+.fld.full{grid-column:1/-1}
+.r{text-align:right}
+td .in.r{text-align:right}
+.tbl-wrap.flat{max-height:none}
+.dotk{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;flex:none}
+.sec-h{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.sec-h .dotk{margin:0;width:11px;height:11px}
+.sec-h h3{margin:0;font:600 16px var(--font)}.sec-h p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+tfoot td{padding:10px 8px;border-top:1px solid var(--line2);background:var(--tint1);font-size:13px}
+tr.tot td{font-weight:800;border-top:1px solid var(--line2)}
+.perd{padding:9px 0;font-weight:600;font-size:13px;color:var(--text)}
+.pairs{display:flex;flex-direction:column;gap:14px}
+.pr{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center}
+.pr .pl{font-weight:700;font-size:12.5px;color:var(--muted)}
+.pt2{display:flex;flex-direction:column;gap:5px}
+.pbx{display:grid;grid-template-columns:1fr 92px;gap:8px;align-items:center}
+.pbx i{display:block;height:10px;border-radius:9px;min-width:2px}
+.pbx i.bud{background:var(--dim2)}
+.pbx b{font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.pbar.bad i{background:linear-gradient(90deg,color-mix(in srgb,var(--bad) 75%,#000),var(--bad))}
+td .pbar{margin-top:4px;height:5px}
+tr.warnrow td{background:color-mix(in srgb,var(--warn) 9%,transparent)}
+.cats{display:flex;flex-direction:column;gap:12px}
+.cat-r{padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;display:flex;flex-direction:column;gap:7px;transition:.15s}
+.cat-r:hover{border-color:var(--line2)}
+.cat-r.on{border-color:var(--accent-line);background:var(--accent-soft)}
+.cat-r.over{border-color:var(--accent);background:var(--accent-soft)}
+.cat-r .sub2{font-size:11.5px}
+.gcard .gname{font-weight:700;font-size:14px}
+.gstats{flex:1;display:flex;flex-direction:column;gap:6px}
+.gstats div{display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
+.gstats span{color:var(--muted)}
+.gstats b{font-variant-numeric:tabular-nums}
+tr.dragging{opacity:.4}
+tbody tr[draggable=true]{cursor:grab}
+.kpis.auto{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}
+@media(max-width:560px){.kpis.auto{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pr{grid-template-columns:1fr}}
