@@ -1,0 +1,2 @@
+/* Simple Budget additions to the Dashivo standard: rules with higher specificity than standard.css */
+html .hb .r span:first-child{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
